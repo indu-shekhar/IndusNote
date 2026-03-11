@@ -9,13 +9,21 @@ InduNote AI is a lightweight, Notion-like block editor built for easy PDF creati
 Preview Screenshots of Generated PDF Output:
 
 <p>
-  <img src="Showcase/preview_2.png" alt="Preview 1" style="max-width:48%;height:auto;border-radius:6px;margin-right:8px;border:1px solid #eee;" />
-  <img src="Showcase/preview_3.png" alt="Preview 2" style="max-width:48%;height:auto;border-radius:6px;border:1px solid #eee;" />
+  <a href="https://drive.google.com/file/d/1GLKocXeWpyWPFi0d6mB1RmcoSIqlMapP/view?usp=drive_link" target="_blank">
+    <img src="Showcase/preview_2.png" alt="Preview 1" style="max-width:48%;height:auto;border-radius:6px;margin-right:8px;border:1px solid #eee;" />
+  </a>
+  <a href="https://drive.google.com/file/d/1GLKocXeWpyWPFi0d6mB1RmcoSIqlMapP/view?usp=drive_link" target="_blank">
+    <img src="Showcase/preview_3.png" alt="Preview 2" style="max-width:48%;height:auto;border-radius:6px;border:1px solid #eee;" />
+  </a>
 </p>
 
 Demo videos (place real links or files):
-- Video 1 (Quick demo): https://example.com/demo1
-- Video 2 (Export walkthrough): https://example.com/demo2
+- PDF creation video: https://drive.google.com/file/d/1GLKocXeWpyWPFi0d6mB1RmcoSIqlMapP/view?usp=drive_link
+- Downloading (Export walkthrough): https://drive.google.com/file/d/1h16yn4iHqxhgzojlNwPyUPaXM60F61d5/view?usp=drive_link
+## 📁 Project Files
+
+All project files and assets are available in this [Google Drive folder](https://drive.google.com/drive/folders/1zUDMKJe_5pVFHBzAzNjNW2XZHLS0uwQO?usp=drive_link).
+
 
 ---
 
@@ -28,6 +36,13 @@ I built InduNote AI to make producing clean, **printable PDFs fast**, **simple**
 Although I would recommend using a **GitHub Copilot** plan(Students) for free using the github auth token. Log in with `gh auth login` and the proxy will call `gh auth token` to get a token for Copilot requests — no manual key management needed.
 
 - with Free Subscription(github student pack): you now create edit and export PDFs with AI assistance for free, use the **gpt-5-mini**, for unlimited usage.
+- I hope you guys like and Iterate upon this one to create your own custom editor or add more funtionality to this eg.:
+  - Add google drive support
+  - Add mermaid rendering support
+  - File/Image attachment support 
+  - etc. (whatever you desire: beauty of open source)
+
+PS: Do PRs if you add features or make improvements, I would love to see what you build on top of this!
 
 ## What you need
 
